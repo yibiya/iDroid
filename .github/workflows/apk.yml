@@ -171,3 +171,5 @@ jobs:
             gh release create "$TAG" out/*.apk --title "iDroid ${TAG#v}" --latest --generate-notes \
               --verify-tag
           fi
+
+# Build on the fork: the same workflow, so this branch's APK can be made here.
